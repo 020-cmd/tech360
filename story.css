@@ -1,0 +1,174 @@
+/* ====== base e fundo ====== */
+:root{
+  --bg:#0b0f16;
+  --panel:#0f1622;
+  --ring:#55cdfc;
+  --text:#eaf0f4;
+  --muted:#a7bac7;
+  --brand:#2ea6ff;
+  
+}
+
+*{
+  box-sizing:border-box;
+  
+}
+
+body{
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: radial-gradient(1200px 900px at 20% -10%, #152338 0%, transparent 60%),
+              radial-gradient(1000px 800px at 120% 110%, #0e1a2a 0%, transparent 55%),
+              linear-gradient(180deg, #070b11 0%, var(--bg) 100%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:15px;
+  
+}
+
+/* ====== canvas do story (1280x780) ====== */
+.story{
+  width: 1280px;
+  height: 780px;
+  max-width: 100%;
+  aspect-ratio: 9 / 16;
+  background: rgba(0, 0, 0, 0.384);
+  border: 1px solid #15243a;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55), inset 0 0 0 1px rgba(255,255,255,.02);
+  padding: 0 45px;
+  display:flex;
+  flex-direction:column;
+  gap: 7px;
+}
+
+/* ====== topo ====== */
+.topo{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+
+}
+
+.topo h1{
+  font-size: 30px; 
+  letter-spacing: .5px; 
+  color:#ffffff; 
+  font-weight:800;
+ margin-top: 8px;
+}
+.slogan{
+  color: var(--brand);
+  font-size: 15px;
+  letter-spacing:.2px;
+  margin-top: -25px;
+  margin-left: 50px;
+  
+}
+
+.main{
+  text-align:center;
+  font-size: 13px;
+  margin-top: 3px;
+  color:#fff;
+   background: linear-gradient(180deg, #0f1624 0%, #0d1420 100%);
+  border: 1px solid var(--ring);
+  border-radius: 24px;
+  padding: 3px 5px;
+  box-shadow: 0 9px 20px #1c3350;
+}
+
+/* ====== títulos ====== */
+.sec-title{
+  text-align:center;
+  font-size: 15px;
+  margin-top: 5px;
+  color:#fff;
+  
+}
+
+/* ====== cards ====== */
+.card{
+  background: linear-gradient(180deg, #0f1624 0%, #0d1420 100%);
+  border: 1px solid var(--ring);
+  border-radius: 24px;
+  padding: 5px 10px;
+  box-shadow: 0 5px 40px #1c3350;
+}
+.card + .card{
+  margin-top: ;
+}
+
+.card h3{
+  font-size: 13px;
+  color:#ffffff;
+  margin-bottom: 0;
+  letter-spacing:.4px;
+}
+
+/* ====== listas ====== */
+.lista{
+  list-style: none;
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+}
+.lista li{
+  display:grid;
+  grid-template-columns: 1fr auto;
+  align-items:start;
+  gap:0;
+  padding:4px 6px;
+  border-radius:16px;
+  background: rgba(255,255,255,.02);
+  border:1px solid rgba(46,166,255,.12);
+}
+.lista li span{
+  color:#d7e6ef;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.lista li b{
+  font-size: 14px;
+  color:#ffffff;
+  padding-left: 12px;
+}
+
+/* ====== rodapé ====== */
+.rodape{
+  margin-bottom:0;
+  text-align:center;
+  padding-top: 2px;
+}
+.rodape h3{
+  font-size:15px;
+  margin-bottom:10px;
+  color:#fff;
+}
+.contatos{
+  display:flex;
+  justify-content:center;
+  gap:50px;
+  flex-wrap:wrap;
+}
+.item{
+  font-size:14px;
+  color:#d7e6ef;
+  background: rgba(46,166,255,.08);
+  border:1px solid rgba(46,166,255,.2);
+  padding:8px 12px;
+  border-radius:14px;
+  font-weight: bolder;
+}
+
+/* ====== responsivo de edição/preview ====== */
+@media (max-width: 30px){
+  .story{padding:28px 22px;border-radius:18px}
+  .topo h1{font-size:40px}
+  .slogan{font-size:20px}
+  .sec-title{font-size:18px}
+  .card h3{font-size:10px}
+  .lista li span, .lista li b{font-size:16px}
+  .rodape h3{font-size:20px}
+  .item{font-size:16px}
+}
